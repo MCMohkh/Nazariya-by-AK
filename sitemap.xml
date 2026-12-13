@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url><loc>https://nazaariya.com/</loc><lastmod>2026-12-13</lastmod><priority>1.0</priority><image:image><image:loc>https://nazaariya.com/og.png</image:loc></image:image></url>
+<url><loc>https://nazaariya.com/about.html</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority><image:image><image:loc>https://nazaariya.com/assets/og-about.png</image:loc></image:image></url>
+<url><loc>https://nazaariya.com/work.html</loc><lastmod>2026-12-13</lastmod><priority>0.9</priority><image:image><image:loc>https://nazaariya.com/assets/og-work.png</image:loc></image:image></url>
+<url><loc>https://nazaariya.com/services.html</loc><lastmod>2026-12-13</lastmod><priority>0.9</priority><image:image><image:loc>https://nazaariya.com/assets/og-services.png</image:loc></image:image></url>
+<url><loc>https://nazaariya.com/collaborations.html</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority><image:image><image:loc>https://nazaariya.com/assets/og-collaborations.png</image:loc></image:image></url>
+<url><loc>https://nazaariya.com/contact.html</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority><image:image><image:loc>https://nazaariya.com/assets/og-contact.png</image:loc></image:image></url>
+</urlset>
