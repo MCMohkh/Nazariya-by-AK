@@ -20,9 +20,12 @@ if(form){const oc=document.getElementById('other-check'),oi=document.getElementB
  oc.addEventListener('change',()=>oi.classList.toggle('show',oc.checked));
  const st=document.getElementById('form-status'),btn=form.querySelector('[type=submit]'),ok=st.textContent;
  form.addEventListener('submit',e=>{e.preventDefault();btn.disabled=true;st.classList.remove('show');
+  const fail=err=>{console.error('Enquiry form error:',err);btn.disabled=false;st.textContent='Something went wrong. Please try again shortly.';st.classList.add('show');};
   fetch(form.action,{method:'POST',body:new URLSearchParams(new FormData(form))})
-  .then(r=>r.json()).then(d=>{if(!d.ok)throw new Error(d.error);st.textContent=ok;form.classList.add('hide-on-success');st.classList.add('show');})
-  .catch(()=>{btn.disabled=false;st.textContent='Something went wrong. Please try again shortly.';st.classList.add('show');});});}
+  .then(r=>r.text()).then(t=>{let d;try{d=JSON.parse(t);}catch(_){throw new Error('Non-JSON reply from Apps Script: '+t.slice(0,160));}
+   if(!d.ok)throw new Error(d.error||'Rejected by Apps Script');
+   st.textContent=ok;form.classList.add('hide-on-success');st.classList.add('show');})
+  .catch(fail);});}
 
 // scroll reveal + count-up (skipped for reduced motion)
 const calm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
